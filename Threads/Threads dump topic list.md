@@ -1,14 +1,14 @@
 # Threads dump topic list
 
-Daftar topik dari simpanan Threads (threads dump). Sumber: 26 file harian di
-`threads-saves/cedjourney/` (28 Okt–26 Nov 2026; 10, 13, 22, dan 25 Nov tidak ada file, 0 post),
-74 post unik, 98 entri —
+Daftar topik dari simpanan Threads (threads dump). Sumber: 27 file harian di
+`threads-saves/cedjourney/` (28 Okt–30 Nov 2026; 10, 13, 22, 25, 27, 28, dan 29 Nov tidak ada file, 0 post),
+74 post unik, 100 entri —
 19 post muncul di lebih dari satu topik/sub-topik.
 
 Konvensi: judul nge-link ke post Threads aslinya; `[[YYYY-MM-DD]]` = file
 harian arsipnya. File ini di-update tiap Minggu bareng push mingguan.
 
-Terakhir diperbarui: 2026-11-26 (cakupan 28 Okt–26 Nov 2026).
+Terakhir diperbarui: 2026-11-30 (cakupan 28 Okt–30 Nov 2026).
 
 ## AI
 
@@ -74,6 +74,7 @@ Terakhir diperbarui: 2026-11-26 (cakupan 28 Okt–26 Nov 2026).
 ### Machine Learning
 
 - 2026-11-03 — [300+ model ML dari top companies buat referensi portfolio](https://www.threads.com/@wahyuikbal_m/post/DfR6spoj5Lg) · arsip: [[2026-11-03]]
+- 2026-11-30 — [300+ model ML dari top companies buat referensi portfolio](https://www.threads.com/@wahyuikbal.ai/post/DfR6spoj5Lg) · arsip: [[2026-11-30]] (post yang sama dengan simpanan 3 Nov, disimpan ulang via @monggoditingali)
 
 ### Model Open-Weight
 
@@ -121,6 +122,7 @@ Terakhir diperbarui: 2026-11-26 (cakupan 28 Okt–26 Nov 2026).
 - 2026-11-03 — [Kerja sampingan apa in this economy?](https://www.threads.com/@farhanaprlla/post/DfPQovzmTIm) · arsip: [[2026-11-03]]
 - 2026-11-03 — [Claude baca CV dari screenshot dan perbaiki seperti recruiter senior](https://www.threads.com/@yourclaudeprompts_/post/DfIEAwKAf6X) · arsip: [[2026-11-03]]
 - 2026-11-03 — [300+ model ML dari top companies buat referensi portfolio](https://www.threads.com/@wahyuikbal_m/post/DfR6spoj5Lg) · arsip: [[2026-11-03]]
+- 2026-11-30 — [300+ model ML dari top companies buat referensi portfolio](https://www.threads.com/@wahyuikbal.ai/post/DfR6spoj5Lg) · arsip: [[2026-11-30]] (post yang sama dengan simpanan 3 Nov, disimpan ulang via @monggoditingali)
 - 2026-11-11 — [7 prompt ChatGPT buat rombak CV sampai dapat 3 panggilan interview](https://www.threads.com/@difathenextlevel/post/DfhVfpzCPHx) · arsip: [[2026-11-11]]
 - 2026-11-15 — [6 hal yang bisa bikin income 2–3x lipat](https://www.threads.com/@nearr90/post/DfwhMBTDxiG) · arsip: [[2026-11-15]] (ambisi, gamifikasi, neuroplasticity, psikologi, persuasi, sales & marketing — fokus 6–10 bulan)
 
