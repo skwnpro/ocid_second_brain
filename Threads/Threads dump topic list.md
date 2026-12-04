@@ -1,14 +1,14 @@
 # Threads dump topic list
 
-Daftar topik dari simpanan Threads (threads dump). Sumber: 27 file harian di
-`threads-saves/cedjourney/` (28 Okt–30 Nov 2026; 10, 13, 22, 25, 27, 28, dan 29 Nov tidak ada file, 0 post),
-74 post unik, 100 entri —
+Daftar topik dari simpanan Threads (threads dump). Sumber: 28 file harian di
+`threads-saves/cedjourney/` (28 Okt–3 Des 2026; 10, 13, 22, 25, 27, 28, dan 29 Nov serta 1 dan 2 Des tidak ada file, 0 post),
+75 post unik, 101 entri —
 19 post muncul di lebih dari satu topik/sub-topik.
 
 Konvensi: judul nge-link ke post Threads aslinya; `[[YYYY-MM-DD]]` = file
 harian arsipnya. File ini di-update tiap Minggu bareng push mingguan.
 
-Terakhir diperbarui: 2026-11-30 (cakupan 28 Okt–30 Nov 2026).
+Terakhir diperbarui: 2026-12-04 (cakupan 28 Okt–3 Des 2026).
 
 ## AI
 
@@ -79,6 +79,7 @@ Terakhir diperbarui: 2026-11-30 (cakupan 28 Okt–30 Nov 2026).
 ### Model Open-Weight
 
 - 2026-11-18 — [Eksperimen model AI open-weight: apa itu abliterated model](https://www.threads.com/@m.azhar.alauddin/post/Df4bfZSkZea) · arsip: [[2026-11-18]] (refusal ablation: model normal menolak, versi abliterated tidak; konteks security research/red teaming; eksperimen di 2× NVIDIA L20)
+- 2026-12-03 — [LocateAnything, model grounding objek baru dari NVIDIA — 10x lebih cepat](https://www.threads.com/@prlshell/post/DgcR4kMhYAy) · arsip: [[2026-12-03]] (model visual grounding 3B, huggingface.co/nvidia/LocateAnything-3B, gratis riset non-komersial, komersial ada batasan lisensi; klaim 12,7 vs 1,1 kotak/detik diukur di satu H100, bukan perangkat rumahan)
 
 ### Proyek AI
 
