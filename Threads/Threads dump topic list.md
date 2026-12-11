@@ -1,14 +1,14 @@
 # Threads dump topic list
 
-Daftar topik dari simpanan Threads (threads dump). Sumber: 28 file harian di
-`threads-saves/cedjourney/` (28 Okt–3 Des 2026; 10, 13, 22, 25, 27, 28, dan 29 Nov serta 1 dan 2 Des tidak ada file, 0 post),
-75 post unik, 101 entri —
+Daftar topik dari simpanan Threads (threads dump). Sumber: 29 file harian di
+`threads-saves/cedjourney/` (28 Okt–10 Des 2026; 10, 13, 22, 25, 27, 28, dan 29 Nov serta 1, 2, 4, 5, 6, 7, 8, dan 9 Des tidak ada file, 0 post),
+76 post unik, 102 entri —
 19 post muncul di lebih dari satu topik/sub-topik.
 
 Konvensi: judul nge-link ke post Threads aslinya; `[[YYYY-MM-DD]]` = file
 harian arsipnya. File ini di-update tiap Minggu bareng push mingguan.
 
-Terakhir diperbarui: 2026-12-04 (cakupan 28 Okt–3 Des 2026).
+Terakhir diperbarui: 2026-12-11 (cakupan 28 Okt–10 Des 2026).
 
 ## AI
 
@@ -108,6 +108,7 @@ Terakhir diperbarui: 2026-12-04 (cakupan 28 Okt–3 Des 2026).
 - 2026-10-30 — [LOKA: satu mouse dan keyboard untuk dua komputer, kursor pindah lewat tepi layar](https://www.threads.com/@aufanirsad/post/DfFB0qHE6Fv) · arsip: [[2026-10-30]]
 - 2026-11-04 — [Rekomendasi VPS buat instal AI agent](https://www.threads.com/@anggitrestupi/post/DfRXAhNoMwL) · arsip: [[2026-11-04]]
 - 2026-11-08 — [Sherlock: lacak akun sosmed lama dari satu username](https://www.threads.com/@hannnafiii/post/DfbtzKnmUx7) (OSINT) · arsip: [[2026-11-08]]
+- 2026-12-10 — [Google Apps Script itu OP — jalan tanpa sewa hosting](https://www.threads.com/@ojihere/post/Dgtqumlkgp5) · arsip: [[2026-12-10]] (GAS + Google Sheets buat web app/dashboard internal gratis; batasnya lambat di data besar, limit 6 menit per jalan di akun gratis, dan susah scale — jalur keluar Supabase/Cloudflare/Firebase; detail dari komentar)
 
 ## Properti & Rumah
 
