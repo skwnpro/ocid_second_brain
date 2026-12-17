@@ -1,14 +1,14 @@
 # Threads dump topic list
 
-Daftar topik dari simpanan Threads (threads dump). Sumber: 29 file harian di
-`threads-saves/cedjourney/` (28 Okt–10 Des 2026; 10, 13, 22, 25, 27, 28, dan 29 Nov serta 1, 2, 4, 5, 6, 7, 8, dan 9 Des tidak ada file, 0 post),
-76 post unik, 102 entri —
-19 post muncul di lebih dari satu topik/sub-topik.
+Daftar topik dari simpanan Threads (threads dump). Sumber: 30 file harian di
+`threads-saves/cedjourney/` (28 Okt–16 Des 2026; 10, 13, 22, 25, 27, 28, dan 29 Nov serta 1, 2, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, dan 15 Des tidak ada file, 0 post),
+78 post unik, 105 entri —
+20 post muncul di lebih dari satu topik/sub-topik.
 
 Konvensi: judul nge-link ke post Threads aslinya; `[[YYYY-MM-DD]]` = file
 harian arsipnya. File ini di-update tiap Minggu bareng push mingguan.
 
-Terakhir diperbarui: 2026-12-11 (cakupan 28 Okt–10 Des 2026).
+Terakhir diperbarui: 2026-12-17 (cakupan 28 Okt–16 Des 2026).
 
 ## AI
 
@@ -43,6 +43,7 @@ Terakhir diperbarui: 2026-12-11 (cakupan 28 Okt–10 Des 2026).
 - 2026-11-12 — [Hidden Gems repo GitHub: 1.980+ komponen siap pakai buat Claude Code](https://www.threads.com/@jvri.sa/post/DfkTBBlDqrr) · arsip: [[2026-11-12]] (repo davila7/claude-code-templates)
 - 2026-11-20 — [Tunjukin hasil karya Claude suami kalian](https://www.threads.com/@sariindrianii/post/Df6Q9KkDzW4) · arsip: [[2026-11-20]] (50 balasan terbaru diringkas dari 1.685 total; aplikasi nyata buat istri/keluarga: meal planning & budgeting, website usaha makeup, manajemen stok, POS, affiliate tracker)
 - 2026-11-23 — [Step by step bikin aplikasi keuangan UMKM gratis (Google Sheets + Apps Script + Cloudflare)](https://www.threads.com/@futhon/post/DgClkPbEj-f) · arsip: [[2026-11-23]] (Claude generate kode, Sheets jadi database, frontend di Cloudflare Workers gratis; detail langkah ada di gambar carousel, tidak terbaca)
+- 2026-12-16 — [Kecanduan Claude? Tunjukkan sakau Claude versi kalian](https://www.threads.com/@tresna.apriansyah/post/Dg-Fj67DiO4) · arsip: [[2026-12-16]] (1.625 komentar, disaring 50 pertama + 50 terakhir; kalkulator pajak PPh, aplikasi foto acara QR + Cloudflare, financial tracker; tips anti-limit: tulis state tiap sesi ke file .md)
 
 ### AI Video & Konten
 
@@ -90,6 +91,7 @@ Terakhir diperbarui: 2026-12-11 (cakupan 28 Okt–10 Des 2026).
 - 2026-11-08 — [Pamerin project kalian di sini, yuk saling support](https://www.threads.com/@riswan.syahh/post/DfeFBhBGqPR) · arsip: [[2026-11-08]]
 - 2026-11-09 — [Keluarkan project open source kalian di GitHub](https://www.threads.com/@alfianfahrur/post/DfetmREmSdV) · arsip: [[2026-11-09]] (di dalamnya ada proyek AI: KeiRouter, viserys-agent, superior-skills, refity)
 - 2026-11-20 — [Tunjukin hasil karya Claude suami kalian](https://www.threads.com/@sariindrianii/post/Df6Q9KkDzW4) · arsip: [[2026-11-20]] (aplikasi nyata buat istri/keluarga: meal planning, POS, affiliate tracker, dll.)
+- 2026-12-16 — [Kecanduan Claude? Tunjukkan sakau Claude versi kalian](https://www.threads.com/@tresna.apriansyah/post/Dg-Fj67DiO4) · arsip: [[2026-12-16]] (karya hasil kecanduan Claude dari komentar: kalkulator pajak, aplikasi foto acara, loyalty kopi, financial tracker, template laporan, novel fantasy, dll.)
 
 ### Belajar AI
 
@@ -101,6 +103,7 @@ Terakhir diperbarui: 2026-12-11 (cakupan 28 Okt–10 Des 2026).
 - 2026-10-30 — [LOKA: satu mouse dan keyboard untuk dua komputer, kursor pindah lewat tepi layar](https://www.threads.com/@aufanirsad/post/DfFB0qHE6Fv) · arsip: [[2026-10-30]]
 - 2026-10-30 — [HP Xiaomi itu studio foto Leica — tapi 11 fitur Leica Mode ini sering salah pakai](https://www.threads.com/@milyas_sh/post/DfE_rsqGFex) · arsip: [[2026-10-30]]
 - 2026-10-31 — [Harta karun buat penggiat IoT](https://www.threads.com/@yusup_supriyadi1st/post/DfHzSA_ARn-) · arsip: [[2026-10-31]]
+- 2026-12-16 — [Solo founder hardware Indonesia lagi build apa?](https://www.threads.com/@bigansretro/post/Dg9fuGBkSjG) · arsip: [[2026-12-16]] (90 komentar terbaca seluruhnya; sensor pod boxing + PCB JLCPCB Rp35rb/5 pcs, HYDROSENSE EDGE pantau PPM fuzzy logic, cyclocomp open source, monitoring lift ESP32, casing custom MOQ 1–5 pcs)
 
 ## Tools & PC
 
